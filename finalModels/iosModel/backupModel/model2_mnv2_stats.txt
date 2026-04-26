@@ -1,0 +1,7 @@
+Model Name: model2_mnv2
+Epochs: 10
+Batch Size: 32
+Image Size: 224x224
+------------------------------
+Test Loss: 0.0900
+Test Accuracy: 0.9737
