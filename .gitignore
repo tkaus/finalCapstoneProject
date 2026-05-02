@@ -1,0 +1,3 @@
+# excluding .DS_Store from repository 
+.DS_Store
+

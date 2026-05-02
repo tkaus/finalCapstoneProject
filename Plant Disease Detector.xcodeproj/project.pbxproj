@@ -1,0 +1,470 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		890ADFC72F8DF58300DA3B91 /* Example_Photos in Resources */ = {isa = PBXBuildFile; fileRef = 890ADFC62F8DF58300DA3B91 /* Example_Photos */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		890ADFC62F8DF58300DA3B91 /* Example_Photos */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Example_Photos; path = "Plant Disease Detector/Example_Photos"; sourceTree = "<group>"; };
+		89711B642F7447B100E1AAC7 /* Plant Disease Detector.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Plant Disease Detector.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		890ADFC52F8DF50600DA3B91 /* Exceptions for "Plant Disease Detector" folder in "Plant Disease Detector" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"Example_Photos/Apple___Apple_scab/1f6abf22-93fa-48f0-a509-cc3e210f75f0___FREC_Scab 3172.JPG",
+				"Example_Photos/Apple___Apple_scab/14c623e5-051c-42f6-9e4f-f7a93e6a723c___FREC_Scab 2965.JPG",
+				"Example_Photos/Apple___Apple_scab/bceb695a-e877-4b2b-bf05-241661d511d4___FREC_Scab 3240.JPG",
+				"Example_Photos/Apple___Black_rot/4db50338-6897-4d69-8147-717cae13879c___JR_FrgE.S 8645.JPG",
+				"Example_Photos/Apple___Black_rot/b2d126c0-49f9-4013-a6bf-2c08ffe87f94___JR_FrgE.S 2865.JPG",
+				"Example_Photos/Apple___Black_rot/f0919147-209f-4a73-be01-42a5f160d51b___JR_FrgE.S 3056.JPG",
+				"Example_Photos/Apple___Cedar_apple_rust/1e099d8e-b40c-4cf3-bb52-4e77b5a2dc69___FREC_C.Rust 0155.JPG",
+				"Example_Photos/Apple___Cedar_apple_rust/84eda310-5cbd-4de7-949d-471213cd0016___FREC_C.Rust 3679.JPG",
+				"Example_Photos/Apple___Cedar_apple_rust/a88eb7c4-930a-448e-923e-bef22327fe25___FREC_C.Rust 0044.JPG",
+				"Example_Photos/Apple___healthy/4c7d424b-d418-4b72-84a9-2a639eabb5ec___RS_HL 5734.JPG",
+				"Example_Photos/Apple___healthy/405ca310-f708-4815-b121-5bb315d98f6f___RS_HL 6122.JPG",
+				"Example_Photos/Apple___healthy/d5551b0d-594f-48c7-b689-c409145bf6cf___RS_HL 6325.JPG",
+				"Example_Photos/Blueberry___healthy/36f76812-9b6f-4636-94f6-4a89751d1cec___RS_HL 5466.JPG",
+				"Example_Photos/Blueberry___healthy/42b68a7a-ffb1-4d0a-ac06-e357b63ce3ca___RS_HL 2398.JPG",
+				"Example_Photos/Blueberry___healthy/c157148e-3d6c-48ea-835e-20f6ed63d22d___RS_HL 0593.JPG",
+				"Example_Photos/Cherry_(including_sour)___healthy/9b15b47c-53e0-4873-b51c-d2b6e316d56c___JR_HL 4180.JPG",
+				"Example_Photos/Cherry_(including_sour)___healthy/517b275d-ef1e-49b1-be9e-c7dcc95dab00___JR_HL 3988.JPG",
+				"Example_Photos/Cherry_(including_sour)___healthy/df2935bd-3e9b-4da1-8bba-5a449503f773___JR_HL 9508.JPG",
+				"Example_Photos/Cherry_(including_sour)___Powdery_mildew/66175365-07ce-4b17-af32-5eb54e2266b5___FREC_Pwd.M 4853.JPG",
+				"Example_Photos/Cherry_(including_sour)___Powdery_mildew/e97f7a3c-aa95-4861-9f61-857920dd888a___FREC_Pwd.M 4944.JPG",
+				"Example_Photos/Cherry_(including_sour)___Powdery_mildew/fd7fbe5c-d234-4c16-b587-faed3407e2dd___FREC_Pwd.M 0474.JPG",
+				"Example_Photos/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/97173da1-f3d9-4b42-8e86-3f2a066c1704___RS_GLSp 4449.JPG",
+				"Example_Photos/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/eda51a46-b237-47c4-b19f-97463e2c303a___RS_GLSp 4618.JPG",
+				"Example_Photos/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/fd1e7be2-d635-4d70-85ac-f5d68ce7c2d1___RS_GLSp 4450 copy.jpg",
+				"Example_Photos/Corn_(maize)___Common_rust_/RS_Rust 2335.JPG",
+				"Example_Photos/Corn_(maize)___Common_rust_/RS_Rust 2447.JPG",
+				"Example_Photos/Corn_(maize)___Common_rust_/RS_Rust 2453.JPG",
+				"Example_Photos/Corn_(maize)___healthy/65182820-6207-4a47-b757-9b5ae02b80ef___R.S_HL 8218 copy 2.jpg",
+				"Example_Photos/Corn_(maize)___healthy/d82d7716-06d0-4309-8a57-ce73370ddad7___R.S_HL 8308 copy 2.jpg",
+				"Example_Photos/Corn_(maize)___healthy/dcac2db4-95f4-4209-97fc-bccef6b0acca___R.S_HL 5537 copy 2.jpg",
+				"Example_Photos/Corn_(maize)___Northern_Leaf_Blight/5fc48a9b-7aee-4262-adf3-1102e354dd61___RS_NLB 3690.JPG",
+				"Example_Photos/Corn_(maize)___Northern_Leaf_Blight/7bfceeb5-366f-4cdb-8b5c-9bde0bab6b01___RS_NLB 4010.JPG",
+				"Example_Photos/Corn_(maize)___Northern_Leaf_Blight/d808adb1-8f84-4b4c-84ca-d3f93a349650___RS_NLB 3534.JPG",
+				"Example_Photos/Grape___Black_rot/0e143d33-adc0-41af-92e2-d0bb712d7b72___FAM_B.Rot 5047.JPG",
+				"Example_Photos/Grape___Black_rot/aa41192d-067c-4c6c-b2c7-7381cb22531b___FAM_B.Rot 3277.JPG",
+				"Example_Photos/Grape___Black_rot/db0c2bbb-ce0d-42c3-98fc-3916feff0286___FAM_B.Rot 3102.JPG",
+				"Example_Photos/Grape___Esca_(Black_Measles)/1f772cab-21e1-4458-95fb-6f17e0961d9f___FAM_B.Msls 4141.JPG",
+				"Example_Photos/Grape___Esca_(Black_Measles)/412d9985-5f73-4705-84a5-a2f23f71fc97___FAM_B.Msls 1072.JPG",
+				"Example_Photos/Grape___Esca_(Black_Measles)/df33332e-be7b-4217-b6d3-bc986ece79c9___FAM_B.Msls 4441.JPG",
+				"Example_Photos/Grape___healthy/04991ee7-b17c-420f-90ff-230d4e59361a___Mt.N.V_HL 9055.JPG",
+				"Example_Photos/Grape___healthy/bd88082c-b059-4087-88f4-b6ba9cbf07aa___Mt.N.V_HL 6124.JPG",
+				"Example_Photos/Grape___healthy/e949f6bb-cda7-4824-9a97-67337fc164a5___Mt.N.V_HL 6156.JPG",
+				"Example_Photos/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/35d01fef-46ec-4a5e-ba92-f2a6c0485fda___FAM_L.Blight 1625.JPG",
+				"Example_Photos/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/73ca9d32-c59f-4acc-8adf-f61282dd6afa___FAM_L.Blight 1368.JPG",
+				"Example_Photos/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/cf7d0e37-26c6-4b6a-a44b-d97a4a7f1b68___FAM_L.Blight 1706.JPG",
+				"Example_Photos/Orange___Haunglongbing_(Citrus_greening)/98f9ae7e-778f-47db-8a48-e7c041296d32___CREC_HLB 7908.JPG",
+				"Example_Photos/Orange___Haunglongbing_(Citrus_greening)/a64bace4-d919-43a5-b285-b18b3a39ba34___CREC_HLB 4069.JPG",
+				"Example_Photos/Orange___Haunglongbing_(Citrus_greening)/b00c3713-882a-4b42-81c8-f1909b17a00b___CREC_HLB 4318.JPG",
+				"Example_Photos/Peach___Bacterial_spot/9caf62cb-3862-42f1-be14-3e51db82c871___Rut._Bact.S 0885.JPG",
+				"Example_Photos/Peach___Bacterial_spot/633d70b7-6357-46f7-a4f8-3e924e22ef15___Rut._Bact.S 1161.JPG",
+				"Example_Photos/Peach___Bacterial_spot/a4719606-d614-4505-8b20-ba1792cb35b2___Rutg._Bact.S 2115.JPG",
+				"Example_Photos/Peach___healthy/03913ec4-36a4-4591-a3f5-33b1cc1a53a0___Rutg._HL 3663.JPG",
+				"Example_Photos/Peach___healthy/7204d56c-0a24-4a34-a3b8-8dbe5332e962___Rutg._HL 3523.JPG",
+				"Example_Photos/Peach___healthy/fcec3f5b-0a84-4635-abc6-a2bc6464de6d___Rutg._HL 3644.JPG",
+				"Example_Photos/Pepper,_bell___Bacterial_spot/42ef264d-f255-4674-885a-0921a0e7f649___JR_B.Spot 9022.JPG",
+				"Example_Photos/Pepper,_bell___Bacterial_spot/47fbd17d-c078-4465-8816-c675abd9c850___JR_B.Spot 3185.JPG",
+				"Example_Photos/Pepper,_bell___Bacterial_spot/435993b8-c7f7-47fd-85ad-bdb04ab3e8bb___JR_B.Spot 8976.JPG",
+				"Example_Photos/Pepper,_bell___healthy/4b7612c8-8f1c-4cdf-a4bb-2a9d266daa91___JR_HL 8852.JPG",
+				"Example_Photos/Pepper,_bell___healthy/ade83a82-f521-48d3-acde-24d5ad677350___JR_HL 7764.JPG",
+				"Example_Photos/Pepper,_bell___healthy/f4b1affb-3b72-44b5-890c-e7d45ab612b3___JR_HL 8825.JPG",
+				"Example_Photos/Potato___Early_blight/1994cd3e-4000-4c56-bede-d35a1eecc287___RS_Early.B 6867.JPG",
+				"Example_Photos/Potato___Early_blight/acb84d77-5b1c-4beb-be27-99fee467bf1f___RS_Early.B 7577.JPG",
+				"Example_Photos/Potato___Early_blight/bc7552e4-3901-41b8-8bef-727eeca4270e___RS_Early.B 7942.JPG",
+				"Example_Photos/Potato___healthy/31a09d39-6791-4ecb-8f44-af2ed85dbd33___RS_HL 1970.JPG",
+				"Example_Photos/Potato___healthy/61b05f0a-14bc-4c8f-a256-57c8b8898d8c___RS_HL 1769.JPG",
+				"Example_Photos/Potato___healthy/bf2bffbb-cd8f-4d36-bd58-847808397c75___RS_HL 1786.JPG",
+				"Example_Photos/Potato___Late_blight/2ef5c4f6-a798-40fd-8380-f444f3290987___RS_LB 4428.JPG",
+				"Example_Photos/Potato___Late_blight/e3d4df7f-f184-453e-8a99-3cb0de5a2488___RS_LB 3959.JPG",
+				"Example_Photos/Potato___Late_blight/e766a563-c87a-4d14-ae00-898ce62e15d4___RS_LB 5123.JPG",
+				"Example_Photos/Raspberry___healthy/67e543d3-ae80-4e75-8d3b-67cb1d509b29___Mary_HL 6378.JPG",
+				"Example_Photos/Raspberry___healthy/72c1479c-a940-4709-a9f7-46a1fb1ac89b___Mary_HL 9238.JPG",
+				"Example_Photos/Raspberry___healthy/f73bf684-5c02-4b2e-83d7-f32839231ec1___Mary_HL 9322.JPG",
+				"Example_Photos/Soybean___healthy/107bfa79-3b21-4e4b-9f83-864f7d27a050___RS_HL 6888.JPG",
+				"Example_Photos/Soybean___healthy/c62871d3-79f6-4714-8ab4-fc23293c8315___RS_HL 4131.JPG",
+				"Example_Photos/Soybean___healthy/cb5a7b17-53a2-47c6-9316-749c2d45aef1___RS_HL 7354.JPG",
+				"Example_Photos/Squash___Powdery_mildew/565c4158-2b6a-45a7-af2c-830047ffb8ac___MD_Powd.M 0377.JPG",
+				"Example_Photos/Squash___Powdery_mildew/d645c024-82da-4cf5-8472-9f6be9269311___MD_Powd.M 0397.JPG",
+				"Example_Photos/Squash___Powdery_mildew/f7f18a4b-282f-4c0f-a39c-c3ed336a21fe___MD_Powd.M 1047.JPG",
+				"Example_Photos/Strawberry___healthy/8f558908-aa1b-4a86-855a-5094c2392e5a___RS_HL 1973.JPG",
+				"Example_Photos/Strawberry___healthy/abdd34a0-ab02-41e0-95a3-a014ab863ec2___RS_HL 1757.JPG",
+				"Example_Photos/Strawberry___healthy/b8e9ed27-8e37-4214-9206-f8c0ef21cf4d___RS_HL 4847.JPG",
+				"Example_Photos/Strawberry___Leaf_scorch/1d3d9fb0-9c00-4763-b023-8fa65f591940___RS_L.Scorch 1336.JPG",
+				"Example_Photos/Strawberry___Leaf_scorch/02e9468a-3eb0-448b-a6b0-f2c8cbc1a9e7___RS_L.Scorch 1469.JPG",
+				"Example_Photos/Strawberry___Leaf_scorch/7435a709-e8cf-47df-a9a2-a6ec089d077f___RS_L.Scorch 1122.JPG",
+				"Example_Photos/Tomato___Bacterial_spot/6a63c776-470d-41a4-b94d-3b90dfd12f0e___GCREC_Bact.Sp 3505.JPG",
+				"Example_Photos/Tomato___Bacterial_spot/612a4230-6e25-4506-a91c-86854d203205___UF.GRC_BS_Lab Leaf 0756.JPG",
+				"Example_Photos/Tomato___Bacterial_spot/f2f807a2-8777-4a1f-a33b-d1826d9d36c8___GCREC_Bact.Sp 3786.JPG",
+				"Example_Photos/Tomato___Early_blight/7b085d56-6867-4946-8208-5823afeba034___RS_Erly.B 7384.JPG",
+				"Example_Photos/Tomato___Early_blight/cb0e04ea-9d44-4c3f-b528-d7aa32aa0b85___RS_Erly.B 7850.JPG",
+				"Example_Photos/Tomato___Early_blight/f79134d0-8c6a-43ad-ba78-9323f9a9f84f___RS_Erly.B 9427.JPG",
+				"Example_Photos/Tomato___healthy/9e2a71e5-2a59-4e62-9c6c-581fe9091a10___RS_HL 0132.JPG",
+				"Example_Photos/Tomato___healthy/a5e54e01-2cd5-482a-bfba-8728ca32473c___GH_HL Leaf 426.JPG",
+				"Example_Photos/Tomato___healthy/e2991a66-412d-4841-8dc0-524e38338a82___GH_HL Leaf 517.1.JPG",
+				"Example_Photos/Tomato___Late_blight/3d9cca85-96cf-4186-b863-933bbbbc8075___GHLB2 Leaf 117.4.JPG",
+				"Example_Photos/Tomato___Late_blight/72e49321-5eeb-4669-9641-0e9146da9159___RS_Late.B 5102.JPG",
+				"Example_Photos/Tomato___Late_blight/aa2b76f2-a7e8-443c-81eb-20c00c0fd488___GHLB_PS Leaf 39.1 Day 16.jpg",
+				"Example_Photos/Tomato___Leaf_Mold/4c11a95e-122b-4e5e-a90c-cb550f8f6bb2___Crnl_L.Mold 7176.JPG",
+				"Example_Photos/Tomato___Leaf_Mold/87a12625-8af0-43af-9169-4037ba079743___Crnl_L.Mold 9124.JPG",
+				"Example_Photos/Tomato___Leaf_Mold/dc533794-bc05-4564-b110-dea895234a02___Crnl_L.Mold 9068.JPG",
+				"Example_Photos/Tomato___Septoria_leaf_spot/1fea28dc-c071-4373-af8c-97e8d0646044___JR_Sept.L.S 2596.JPG",
+				"Example_Photos/Tomato___Septoria_leaf_spot/d535908b-c781-41c5-9afc-b7aa0358d466___JR_Sept.L.S 8389.JPG",
+				"Example_Photos/Tomato___Septoria_leaf_spot/f908f130-1a88-49da-9f6a-0cb7312da739___JR_Sept.L.S 2460.JPG",
+				"Example_Photos/Tomato___Spider_mites Two-spotted_spider_mite/82306885-f863-4d0c-983b-9c479a0ff83f___Com.G_SpM_FL 9478.JPG",
+				"Example_Photos/Tomato___Spider_mites Two-spotted_spider_mite/fa05ccd2-725d-4664-aaca-1c8b69d73b10___Com.G_SpM_FL 1505.JPG",
+				"Example_Photos/Tomato___Spider_mites Two-spotted_spider_mite/fd3b6292-6d21-4f4a-969f-9ed064e2c451___Com.G_SpM_FL 1415.JPG",
+				"Example_Photos/Tomato___Target_Spot/ac946977-3f2b-4500-8920-607173e37def___Com.G_TgS_FL 7901.JPG",
+				"Example_Photos/Tomato___Target_Spot/c6fc37bf-8462-49c9-ac5c-a5f078e34ea4___Com.G_TgS_FL 7958.JPG",
+				"Example_Photos/Tomato___Target_Spot/fb967f21-6c02-4bd3-9145-ee91db7eb2c8___Com.G_TgS_FL 8059.JPG",
+				"Example_Photos/Tomato___Tomato_mosaic_virus/97aa541d-9ac5-4933-8977-2bd64094ad38___PSU_CG 2070.JPG",
+				"Example_Photos/Tomato___Tomato_mosaic_virus/bdcbce9a-e672-47e2-97d0-1b4e7e57f188___PSU_CG 2403.JPG",
+				"Example_Photos/Tomato___Tomato_mosaic_virus/c7f8e876-66c2-4014-82a4-47d4556bfb7d___PSU_CG 2418.JPG",
+				"Example_Photos/Tomato___Tomato_Yellow_Leaf_Curl_Virus/1af07f2b-027b-4792-80c5-2c20a4ed538c___YLCV_NREC 0179.JPG",
+				"Example_Photos/Tomato___Tomato_Yellow_Leaf_Curl_Virus/9f7be972-e41d-4732-be14-8e465f622223___YLCV_NREC 2780.JPG",
+				"Example_Photos/Tomato___Tomato_Yellow_Leaf_Curl_Virus/63f709d8-9221-44ef-b069-a930681078a0___YLCV_NREC 0227.JPG",
+			);
+			target = 89711B632F7447B100E1AAC7 /* Plant Disease Detector */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		89711B662F7447B100E1AAC7 /* Plant Disease Detector */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				890ADFC52F8DF50600DA3B91 /* Exceptions for "Plant Disease Detector" folder in "Plant Disease Detector" target */,
+			);
+			path = "Plant Disease Detector";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		89711B612F7447B100E1AAC7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		89711B5B2F7447B100E1AAC7 = {
+			isa = PBXGroup;
+			children = (
+				890ADFC62F8DF58300DA3B91 /* Example_Photos */,
+				89711B662F7447B100E1AAC7 /* Plant Disease Detector */,
+				89711B652F7447B100E1AAC7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		89711B652F7447B100E1AAC7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				89711B642F7447B100E1AAC7 /* Plant Disease Detector.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		89711B632F7447B100E1AAC7 /* Plant Disease Detector */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 89711B6F2F7447B200E1AAC7 /* Build configuration list for PBXNativeTarget "Plant Disease Detector" */;
+			buildPhases = (
+				89711B602F7447B100E1AAC7 /* Sources */,
+				89711B612F7447B100E1AAC7 /* Frameworks */,
+				89711B622F7447B100E1AAC7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				89711B662F7447B100E1AAC7 /* Plant Disease Detector */,
+			);
+			name = "Plant Disease Detector";
+			packageProductDependencies = (
+			);
+			productName = "Plant Disease Detector";
+			productReference = 89711B642F7447B100E1AAC7 /* Plant Disease Detector.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		89711B5C2F7447B100E1AAC7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					89711B632F7447B100E1AAC7 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = 89711B5F2F7447B100E1AAC7 /* Build configuration list for PBXProject "Plant Disease Detector" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 89711B5B2F7447B100E1AAC7;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 89711B652F7447B100E1AAC7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				89711B632F7447B100E1AAC7 /* Plant Disease Detector */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		89711B622F7447B100E1AAC7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				890ADFC72F8DF58300DA3B91 /* Example_Photos in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		89711B602F7447B100E1AAC7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		89711B6D2F7447B200E1AAC7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		89711B6E2F7447B200E1AAC7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		89711B702F7447B200E1AAC7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = FK54Q9R6R7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "This app requires the use of the camera. ";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tylerk.Plant-Disease-Detector";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		89711B712F7447B200E1AAC7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = FK54Q9R6R7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "This app requires the use of the camera. ";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tylerk.Plant-Disease-Detector";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		89711B5F2F7447B100E1AAC7 /* Build configuration list for PBXProject "Plant Disease Detector" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				89711B6D2F7447B200E1AAC7 /* Debug */,
+				89711B6E2F7447B200E1AAC7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		89711B6F2F7447B200E1AAC7 /* Build configuration list for PBXNativeTarget "Plant Disease Detector" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				89711B702F7447B200E1AAC7 /* Debug */,
+				89711B712F7447B200E1AAC7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 89711B5C2F7447B100E1AAC7 /* Project object */;
+}
