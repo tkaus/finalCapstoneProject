@@ -7,7 +7,7 @@ coreML model used in the IOS app as well as an unused TFlite model that was crea
 could not be created or used. 
 
 ## Training and Testing Scripts 
-The training and testing scripts are found in the trainingAndTestingScripts/ folder. It contains all fo the scripts used
+The training and testing scripts are found in the trainingAndTestingScripts/ folder. It contains all of the scripts used
 to train, test, and convert the model to coreML. 
 
 ## IOS App Files  
